@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-09 12:06:35 KST",
+  "timestamp": "2026-11-16 12:18:45 KST",
   "status": "COMPLETED",
   "totalRings": 41,
   "updatedCount": 0,
@@ -44,7 +44,7 @@
       "imageUrl": "./images/rings/cartier-c-de-cartier-1d.png?v=20260909-7",
       "krPrice": 2650000,
       "jpPrice": 286000,
-      "krStatus": "🟢 공식몰 연동 확인",
+      "krStatus": "🟢 공식몰 정가 일치 확인",
       "jpStatus": "🟢 공식몰 연동 확인",
       "krCode": 200,
       "jpCode": 200,
